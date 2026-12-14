@@ -126,12 +126,6 @@ header {
     color: var(--cobalt);
 }
 
-/* last nav item (Contact) is the filled pill */
-.nav li:last-child a {
-    background: var(--cobalt);
-    color: #fff;
-}
-
 .nav li:last-child a:hover {
     background: var(--ink);
     color: #fff;
