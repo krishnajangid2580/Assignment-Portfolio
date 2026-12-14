@@ -609,8 +609,8 @@ header {
 .card-top {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 16px;
-    margin-bottom: 20px;
 }
 
 .skills i {
@@ -634,36 +634,6 @@ header {
 .card-top .level p {
     font-size: .9rem;
     color: rgba(255, 255, 255, .65);
-}
-
-.card-bottom {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-}
-
-.progress {
-    flex: 1;
-    height: 9px;
-    background: rgba(255, 255, 255, .14);
-    border-radius: 9px;
-    overflow: hidden;
-}
-
-.progress-bar {
-    height: 100%;
-    border-radius: 9px;
-    background: linear-gradient(90deg, var(--turquoise), var(--marigold));
-    transform-origin: left;
-    animation: grow 1.5s var(--ease) .3s backwards;
-}
-
-.card-bottom p {
-    font-family: var(--display);
-    font-weight: 700;
-    min-width: 3ch;
-    text-align: right;
-    color: #fff;
 }
 
 /* ============ ASSIGNMENTS ============ */
